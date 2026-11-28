@@ -44,14 +44,14 @@
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/movierulz.cs3",
         "status": 1,
-        "version": 1,
+        "version": 2,
         "name": "movierulz",
         "internalName": "movierulz",
         "authors": [
             "cookie \ud83c\udf6a"
         ],
         "description": "telugu movies and dubbed cinema",
-        "fileSize": 68657,
+        "fileSize": 68639,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "te",
         "tvTypes": [
@@ -60,7 +60,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/movierulz.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-28c4c5197a5200df24636f622536a87d2df61edf9dd8bc7bf592d132f334a037"
+        "fileHash": "sha256-0cba6a44131c57f094de151bc6b1c6151950355a6e6d457793ab95d5e939809c"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/movieswood.cs3",
