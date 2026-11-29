@@ -105,26 +105,6 @@
         "fileHash": "sha256-ec74cf3225abe31d82b010402ed90efaa3cfcbbd76d211ede0ecbac362aa2837"
     },
     {
-        "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/nunodrama.cs3",
-        "status": 1,
-        "version": 2,
-        "name": "nunodrama",
-        "internalName": "nunodrama",
-        "authors": [
-            "cookie \ud83c\udf6a"
-        ],
-        "description": "short drama catalogues with english/indonesian switch",
-        "fileSize": 76518,
-        "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
-        "language": "all",
-        "tvTypes": [
-            "AsianDrama"
-        ],
-        "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/nunodrama.png",
-        "apiVersion": 1,
-        "fileHash": "sha256-5b8884e2f07089fd05335ae714c99ab2342e282876947bbb090b02cf9380f25c"
-    },
-    {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/omnisource.cs3",
         "status": 1,
         "version": 1,
