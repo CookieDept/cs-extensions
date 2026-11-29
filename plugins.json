@@ -107,14 +107,14 @@
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/nunodrama.cs3",
         "status": 1,
-        "version": 1,
+        "version": 2,
         "name": "nunodrama",
         "internalName": "nunodrama",
         "authors": [
             "cookie \ud83c\udf6a"
         ],
         "description": "short drama catalogues with english/indonesian switch",
-        "fileSize": 76384,
+        "fileSize": 76518,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "all",
         "tvTypes": [
@@ -122,7 +122,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/nunodrama.png",
         "apiVersion": 1,
-        "fileHash": "sha256-6d5750e5387cbbfd07a80ba5500cdf2a2d005e1d48e7302aa01c9a24043f6fbf"
+        "fileHash": "sha256-5b8884e2f07089fd05335ae714c99ab2342e282876947bbb090b02cf9380f25c"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/omnisource.cs3",
@@ -150,14 +150,14 @@
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/reelfren.cs3",
         "status": 1,
-        "version": 4,
+        "version": 5,
         "name": "reelfren",
         "internalName": "reelfren",
         "authors": [
             "cookie \ud83c\udf6a"
         ],
         "description": "short dramas from every ReelFren provider",
-        "fileSize": 48820,
+        "fileSize": 50277,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "all",
         "tvTypes": [
@@ -167,7 +167,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/reelfren.png",
         "apiVersion": 1,
-        "fileHash": "sha256-9e76b3b9a774b652f7d5e5e65cf536ba3b19b46778cf7d3b09bd15a735b8da20"
+        "fileHash": "sha256-29d5306ea13c34a4a58c3988312e63de49300f8a17e8bedd45056936997e53fe"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/stremio.cs3",
