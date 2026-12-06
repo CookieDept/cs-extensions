@@ -159,7 +159,7 @@
             "cookie \ud83c\udf6a"
         ],
         "description": "stremio add-ons as cloudstream sources",
-        "fileSize": 173953,
+        "fileSize": 174088,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "en",
         "tvTypes": [
@@ -169,7 +169,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/stremio.png",
         "apiVersion": 1,
-        "fileHash": "sha256-2d9219a0b0cac2f0688d85dd10752f008ed40d05e49db85f2b65e12d2ce41f8a"
+        "fileHash": "sha256-06c94d2565e84b2a3a176d1c9cdf1683297215f5bb5685d63a68c3a1710251cc"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/teluguscreen.cs3",
