@@ -22,26 +22,6 @@
         "fileHash": "sha256-542efb963b5ef95219dd6426ca1d85d617616de570667f98339b146f5c7a8e12"
     },
     {
-        "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/finddrama.cs3",
-        "status": 1,
-        "version": 1,
-        "name": "finddrama",
-        "internalName": "finddrama",
-        "authors": [
-            "cookie \ud83c\udf6a"
-        ],
-        "description": "short dramas",
-        "fileSize": 75537,
-        "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
-        "language": "all",
-        "tvTypes": [
-            "AsianDrama"
-        ],
-        "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/finddrama.png",
-        "apiVersion": 1,
-        "fileHash": "sha256-8b691c9e59e1253c2a805d5dd39800a1540aed1f5d5d80119304e7305a2a032c"
-    },
-    {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/movierulz.cs3",
         "status": 1,
         "version": 2,
