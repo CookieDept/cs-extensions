@@ -94,7 +94,7 @@
             "decodede"
         ],
         "description": "one home for movie and tv streams",
-        "fileSize": 171517,
+        "fileSize": 155974,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "en",
         "tvTypes": [
@@ -105,7 +105,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/omnisource.png",
         "apiVersion": 1,
-        "fileHash": "sha256-ccc0b37815f757cd5fd391b5eb2b37d0866aa47dc7af7b3b2e69919417d4dfda"
+        "fileHash": "sha256-b4eaaacae0b1b5ed3051d902f9dac3ac56d13370e0647d949cb509981a886269"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/stremio.cs3",
