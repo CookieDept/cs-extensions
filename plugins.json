@@ -9,7 +9,7 @@
             "cookie \ud83c\udf6a"
         ],
         "description": "indian multi language",
-        "fileSize": 116969,
+        "fileSize": 132051,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "hi",
         "tvTypes": [
@@ -19,7 +19,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/animerulz.jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-542efb963b5ef95219dd6426ca1d85d617616de570667f98339b146f5c7a8e12"
+        "fileHash": "sha256-484bc7f8c5104b730a424a956b13913c4fe39c790fa13bcf391d9c3c2c0b46c2"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/movierulz.cs3",
@@ -43,6 +43,27 @@
         "fileHash": "sha256-bec1f85b818cfd17c6af415ac0c24af7e70785bcb6c1cd47271b710d9347df79"
     },
     {
+        "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/moviesday.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "moviesday",
+        "internalName": "moviesday",
+        "authors": [
+            "cookie \ud83c\udf6a"
+        ],
+        "description": "telugu featured and dubbed movies",
+        "fileSize": 62185,
+        "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
+        "language": "te",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/moviesday.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-56f4393472432290a0e88bec57433825e21b9de10896fdcdb2f23109970f8394"
+    },
+    {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/movieswood.cs3",
         "status": 1,
         "version": 1,
@@ -52,7 +73,7 @@
             "cookie \ud83c\udf6a"
         ],
         "description": "indian multi language",
-        "fileSize": 54968,
+        "fileSize": 73734,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "te",
         "tvTypes": [
@@ -61,7 +82,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/movieswood.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-6b453518a787823742e5fe785e92d972c6ac361a87a5e12d4e76a0847e57e536"
+        "fileHash": "sha256-763941f7bc9bc246a499073442ddc85e0aa089ea61e9bb940b7d31f5d746febe"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/moviezwap.cs3",
@@ -73,7 +94,7 @@
             "cookie \ud83c\udf6a"
         ],
         "description": "telugu movies, series and hollywood dubbed",
-        "fileSize": 38848,
+        "fileSize": 47379,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "te",
         "tvTypes": [
@@ -82,7 +103,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/moviezwap.png",
         "apiVersion": 1,
-        "fileHash": "sha256-ec74cf3225abe31d82b010402ed90efaa3cfcbbd76d211ede0ecbac362aa2837"
+        "fileHash": "sha256-9916559c91e5b01e5c6ff38ef3ba087caba619bab7797d75f7225835ffff401f"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/omnisource.cs3",
@@ -139,7 +160,7 @@
             "cookie \ud83c\udf6a"
         ],
         "description": "telugu movies in hd",
-        "fileSize": 21905,
+        "fileSize": 27793,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "te",
         "tvTypes": [
@@ -147,7 +168,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/teluguscreen.png",
         "apiVersion": 1,
-        "fileHash": "sha256-a5287152745541c2fdfc717e00719d6380625ec1b1ef1671f11c943307fef574"
+        "fileHash": "sha256-599582cbc8b1ffd72a2ede447134f0cff286a4499b70255667d0e799b8274595"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/wcotv.cs3",
@@ -159,7 +180,7 @@
             "cookie"
         ],
         "description": "cartoons, anime, series and movies from wco",
-        "fileSize": 100883,
+        "fileSize": 104576,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "en",
         "tvTypes": [
@@ -170,6 +191,6 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/wcotv.jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-4190445a6a8a18fac6dcb7abaafff2bcdc7b4ac96b966f414567e9c13c9c2c0e"
+        "fileHash": "sha256-7a4b983e162c3e25cabb41d132ace23e4578dac44340bf89249b77e983b1c4ba"
     }
 ]
