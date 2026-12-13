@@ -24,14 +24,14 @@
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/mkvbase.cs3",
         "status": 1,
-        "version": 4,
+        "version": 5,
         "name": "mkvbase",
         "internalName": "mkvbase",
         "authors": [
             "cookie \ud83c\udf6a"
         ],
         "description": "search and play via mkvbase links",
-        "fileSize": 120662,
+        "fileSize": 127080,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "en",
         "tvTypes": [
@@ -40,7 +40,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/mkvbase.png",
         "apiVersion": 1,
-        "fileHash": "sha256-84faf3ac1d236d7c45516e325d062d8d0517fca07fa7edf1576f380972dfd750"
+        "fileHash": "sha256-41407b9c6a0950a8e30b1b8e06c0051f3d153a6fb35164152112737d7fbb756c"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/movierulz.cs3",
