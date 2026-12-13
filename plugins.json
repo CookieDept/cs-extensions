@@ -30,8 +30,8 @@
         "authors": [
             "cookie \ud83c\udf6a"
         ],
-        "description": "private link search engine \u2014 latest movie links",
-        "fileSize": 107218,
+        "description": "search and play via mkvbase links",
+        "fileSize": 118227,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "en",
         "tvTypes": [
@@ -40,7 +40,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/mkvbase.png",
         "apiVersion": 1,
-        "fileHash": "sha256-4ffc561f50264a595705a2d9f9cf0141ed58e04a8175407c9fd2607c23860bf3"
+        "fileHash": "sha256-e9643b22e1384bede05b91b094d88406e642db290180c61047f93e1586d3e369"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/movierulz.cs3",
