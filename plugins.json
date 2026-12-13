@@ -24,7 +24,7 @@
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/mkvbase.cs3",
         "status": 1,
-        "version": 2,
+        "version": 3,
         "name": "mkvbase",
         "internalName": "mkvbase",
         "authors": [
@@ -40,7 +40,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/mkvbase.png",
         "apiVersion": 1,
-        "fileHash": "sha256-bec735a61d96463785217e9e4fbb79328dee7dd9b47732ad2c2e390c8b767c94"
+        "fileHash": "sha256-c1f750ea95c937c5373a80670cd0f247a010ce6ebcfa7ee6ed8cdd912eba8d52"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/movierulz.cs3",
