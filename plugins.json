@@ -31,7 +31,7 @@
             "cookie \ud83c\udf6a"
         ],
         "description": "search and play via mkvbase links",
-        "fileSize": 118455,
+        "fileSize": 116937,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "en",
         "tvTypes": [
@@ -40,7 +40,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/mkvbase.png",
         "apiVersion": 1,
-        "fileHash": "sha256-c111940c0190b7096aca21df1107aa5b37246093cef27ac20b9c7ee0648d3fbe"
+        "fileHash": "sha256-bec735a61d96463785217e9e4fbb79328dee7dd9b47732ad2c2e390c8b767c94"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/movierulz.cs3",
