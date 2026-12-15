@@ -85,27 +85,6 @@
         "fileHash": "sha256-ea20b136cd7f6304069d1890e8c632f203f7bfe3c199ba6c7445296a848401cc"
     },
     {
-        "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/moviesday.cs3",
-        "status": 1,
-        "version": 1,
-        "name": "moviesday",
-        "internalName": "moviesday",
-        "authors": [
-            "cookie \ud83c\udf6a"
-        ],
-        "description": "telugu featured and dubbed movies",
-        "fileSize": 64811,
-        "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
-        "language": "te",
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/moviesday.png",
-        "apiVersion": 1,
-        "fileHash": "sha256-723bb0d05c483e60719029771b669ed44a699d83f54b480360068910d5e1cfdb"
-    },
-    {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/movieswood.cs3",
         "status": 1,
         "version": 1,
