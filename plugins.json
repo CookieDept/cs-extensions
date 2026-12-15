@@ -24,14 +24,14 @@
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/mkvbase.cs3",
         "status": 1,
-        "version": 11,
+        "version": 1,
         "name": "mkvbase",
         "internalName": "mkvbase",
         "authors": [
             "cookie \ud83c\udf6a"
         ],
         "description": "search and play via mkvbase links",
-        "fileSize": 137539,
+        "fileSize": 137538,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "en",
         "tvTypes": [
@@ -40,12 +40,33 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/mkvbase.png",
         "apiVersion": 1,
-        "fileHash": "sha256-9ae38962e71cccecca3368fd688940a8acdee7535bf6e2e35bee351b096ab844"
+        "fileHash": "sha256-a64847fa31aa7d0fdcab8bc5eed3acf6ca4dfc8d502320f14b85933582484d9b"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/movieblast.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "movieblast",
+        "internalName": "movieblast",
+        "authors": [
+            "cookie \ud83c\udf6a"
+        ],
+        "description": "movies and series via MovieBlast",
+        "fileSize": 27004,
+        "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/movieblast.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-cd5a8dc446267eb250a115c311d71ec05d2cd9c081c8d9e76a727a35d7b62632"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/movierulz.cs3",
         "status": 1,
-        "version": 2,
+        "version": 1,
         "name": "movierulz",
         "internalName": "movierulz",
         "authors": [
@@ -61,7 +82,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/movierulz.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-bec1f85b818cfd17c6af415ac0c24af7e70785bcb6c1cd47271b710d9347df79"
+        "fileHash": "sha256-ea20b136cd7f6304069d1890e8c632f203f7bfe3c199ba6c7445296a848401cc"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/moviesday.cs3",
@@ -129,14 +150,14 @@
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/omnisource.cs3",
         "status": 1,
-        "version": 3,
+        "version": 1,
         "name": "omnisource",
         "internalName": "omnisource",
         "authors": [
             "decodede"
         ],
         "description": "one home for movie and tv streams",
-        "fileSize": 155974,
+        "fileSize": 155759,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "en",
         "tvTypes": [
@@ -147,12 +168,12 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/omnisource.png",
         "apiVersion": 1,
-        "fileHash": "sha256-b4eaaacae0b1b5ed3051d902f9dac3ac56d13370e0647d949cb509981a886269"
+        "fileHash": "sha256-db5b231807f7675bdc9067118409d2230dc6e2f3d6aa31f2297cd2f6fda9607a"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/stremio.cs3",
         "status": 2,
-        "version": 2,
+        "version": 1,
         "name": "stremio",
         "internalName": "stremio",
         "authors": [
@@ -169,7 +190,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/stremio.png",
         "apiVersion": 1,
-        "fileHash": "sha256-06c94d2565e84b2a3a176d1c9cdf1683297215f5bb5685d63a68c3a1710251cc"
+        "fileHash": "sha256-ecff44904cce4b98fd9b77793a3158510305fc0966434e25da2780e25444adff"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/teluguscreen.cs3",
@@ -201,7 +222,7 @@
             "cookie"
         ],
         "description": "cartoons, anime, series and movies from wco",
-        "fileSize": 104576,
+        "fileSize": 104554,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "en",
         "tvTypes": [
@@ -212,6 +233,6 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/wcotv.jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-7a4b983e162c3e25cabb41d132ace23e4578dac44340bf89249b77e983b1c4ba"
+        "fileHash": "sha256-38d58f07b860b71f4654e8bb6d8a8d12c9b505c1a4a6dfe6cd5c034c95aad1d9"
     }
 ]
