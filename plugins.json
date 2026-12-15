@@ -45,14 +45,14 @@
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/movieblast.cs3",
         "status": 1,
-        "version": 7,
+        "version": 8,
         "name": "movieblast",
         "internalName": "movieblast",
         "authors": [
             "cookie \ud83c\udf6a"
         ],
         "description": "movies and series via MovieBlast",
-        "fileSize": 35361,
+        "fileSize": 34520,
         "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
         "language": "hi",
         "tvTypes": [
@@ -61,7 +61,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/movieblast.png",
         "apiVersion": 1,
-        "fileHash": "sha256-db101b2e76bf8de974f49eae04b7d3ac7116a4562b1257606c6bcf63d2ddf3a8"
+        "fileHash": "sha256-4dfd59121e0d37d4dc5e5b007421866086b530abdfe79a26da4171df8d549c2b"
     },
     {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/movierulz.cs3",
