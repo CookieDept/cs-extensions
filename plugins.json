@@ -172,27 +172,6 @@
         "fileHash": "sha256-ecff44904cce4b98fd9b77793a3158510305fc0966434e25da2780e25444adff"
     },
     {
-        "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/teluguott.cs3",
-        "status": 1,
-        "version": 2,
-        "name": "teluguott",
-        "internalName": "teluguott",
-        "authors": [
-            "cookie \ud83c\udf6a"
-        ],
-        "description": "telugu ott releases and popular telugu titles via TMDB",
-        "fileSize": 34229,
-        "repositoryUrl": "https://github.com/CookieDept/cs-extensions",
-        "language": "te",
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "iconUrl": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/icons/teluguott.png",
-        "apiVersion": 1,
-        "fileHash": "sha256-18facdc8add89c2e6cb7c44219448c991bac6f5c22856069d2024af6fdea9f0f"
-    },
-    {
         "url": "https://raw.githubusercontent.com/CookieDept/cs-extensions/main/teluguscreen.cs3",
         "status": 1,
         "version": 1,
